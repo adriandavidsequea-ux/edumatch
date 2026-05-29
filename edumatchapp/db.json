@@ -1,0 +1,64 @@
+{
+  "usuarios": [
+    {
+      "id": "001",
+      "role": "Tutor",
+      "nombre": "Carlos",
+      "apellidos": "Ramírez",
+      "correo": "carlos@uniminuto.edu.co",
+      "password": "123456",
+      "gender": "male",
+      "programa": "Ingeniería de Sistemas",
+      "semestre": 8,
+      "bio": "Apasionado por la programación y la enseñanza."
+    },
+    {
+      "id": "002",
+      "role": "Estudiante",
+      "nombre": "María",
+      "apellidos": "López",
+      "correo": "maria@uniminuto.edu.co",
+      "password": "123456",
+      "gender": "female",
+      "programa": "Diseño Gráfico",
+      "semestre": 4,
+      "bio": "Busco apoyo en matemáticas y programación básica."
+    },
+    {
+      "id": "003",
+      "role": "Tutor",
+      "nombre": "Andrés",
+      "apellidos": "Torres",
+      "correo": "Adnres198@uniminuto.edu.co",
+      "password": "123456",
+      "gender": "male",
+      "programa": "Matemáticas",
+      "semestre": 10,
+      "bio": "Especialista en cálculo y álgebra lineal."
+    },
+    {
+      "id": "004",
+      "role": "Estudiante",
+      "nombre": "Valentina",
+      "apellidos": "García",
+      "correo": "vale@uniminuto.edu.co",
+      "password": "123456",
+      "gender": "female",
+      "programa": "Administración",
+      "semestre": 3,
+      "bio": "Necesito ayuda con estadística y contabilidad."
+    },
+    {
+      "id": "005",
+      "role": "Estudiante",
+      "nombre": "Santiago",
+      "apellidos": "Moreno",
+      "correo": "santi@uniminuto.edu.co",
+      "password": "123456",
+      "gender": "male",
+      "programa": "Ingeniería de Sistemas",
+      "semestre": 5,
+      "bio": "Busco tutor para estructuras de datos."
+    }
+  ]
+}
